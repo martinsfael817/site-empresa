@@ -1,0 +1,8 @@
+{
+  "name": "paraguai ate voce",
+  "description": "Saúde, qualidade e confiança em um só lugar. Catálogo de suplementação esportiva, bem-estar e informações regulatórias com atendimento especializado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
